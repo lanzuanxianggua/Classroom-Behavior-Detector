@@ -1,0 +1,8 @@
+path: E:\PythonProject\Classroom-Behavior-Detector\datasets
+train: images/train
+val: images/train
+# number of classes
+nc: 3
+
+# class names
+names: ['举手','阅读','写']

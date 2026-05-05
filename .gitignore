@@ -1,0 +1,31 @@
+# Datasets (multiple GB)
+Data/
+datasets/
+*.zip
+
+# Model weights
+*.pt
+
+# Ultralytics cache
+*.cache
+
+# Training runs
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
